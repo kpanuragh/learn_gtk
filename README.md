@@ -2,7 +2,7 @@
 
 
 ## Day 1
-[*] Setup Development Environment
+[x] Setup Development Environment
 
 For Developing GTK Applications using JavaScript Need to install gjs package depends on your system for Debian
 
